@@ -32,6 +32,7 @@ public class User implements Serializable {
         this.email = email;
         this.fullName = fullName;
         this.accountType = accountType;
+        this.dateJoined = new Date();
         this.follower = new ArrayList<>();
         this.following = new ArrayList<>();
         this.posts = new ArrayList<>();

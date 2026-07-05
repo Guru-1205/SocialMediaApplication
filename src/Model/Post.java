@@ -26,6 +26,6 @@ public class Post implements Serializable {
 
     @Override
     public String toString(){
-        return "Post Date :"+this.postDate+" Content :"+this.content+" Likes Count :"+this.likes.size()+" Comment Count :"+this.comments.size();
+        return "Post Author :"+ this.author+" Post Date :"+this.postDate+" Content :"+this.content+" Likes Count :"+this.likes.size()+" Comment Count :"+this.comments.size();
     }
 }

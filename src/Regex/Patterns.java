@@ -9,6 +9,6 @@ public class Patterns {
                     "(?=\\S+$)" +              // no whitespace
                     ".{6,}$";
     public static final String EMAIL_PATTERN =
-            "^[a-zA-Z0-9]+@gmail\\.com$";
+            "^[a-z]+@gmail\\.com$";
 
 }

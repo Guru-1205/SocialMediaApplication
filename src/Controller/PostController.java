@@ -14,6 +14,7 @@ public class PostController {
         System.out.println("Enter 3 for deleting the post :");
         System.out.println("Enter 4 for editing the post :");
         int x = input.nextInt();
+        input.nextLine();
         switch (x){
             case 1:
                 createPost(user);
@@ -46,8 +47,9 @@ public class PostController {
         viewOwnPost(user);
         System.out.println("Enter the Post Number that needs to be deleted :");
         int x = input.nextInt();
+        input.nextLine();
         System.out.println("Are you sure you want to delete this Post?");
-        String y =  input.nextLine();
+        String y = input.nextLine();
         if(y.equals("yes")){
             user.posts.remove(x-1);
         }
@@ -57,6 +59,7 @@ public class PostController {
         viewOwnPost(user);
         System.out.println("Enter the Post Number that needs to be edited :");
         int x = input.nextInt();
+        input.nextLine();
         Post p = user.posts.get(x-1);
         System.out.println("Enter the new post content :");
         String content = input.nextLine();

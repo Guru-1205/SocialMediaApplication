@@ -32,15 +32,15 @@ public class UserValidator {
     }
     public static String validatePassword(String password){
         if(Pattern.matches(PASSWORD_PATTERN, password)){
-            return "Password doesnt meet the pattern";
+            return null;
         }
-        return null;
+        return "Password doesnt meet the pattern";
     }
 
     public static String validateEmail(String email){
         if(Pattern.matches(EMAIL_PATTERN, email)){
-            return "Email doesn't meet the pattern";
+            return null;
         }
-        return null;
+        return "Email doesn't meet the pattern";
     }
 }

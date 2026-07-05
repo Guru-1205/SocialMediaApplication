@@ -10,6 +10,33 @@ import static Controller.UserController.users;
 
 public class FollowController {
     static Scanner  input = new Scanner(System.in);
+
+    public static void followOrchestrator(User user) {
+        System.out.println("Enter 1 for search the user by name :");
+        System.out.println("Enter 2 for follow user :");
+        System.out.println("Enter 3 for unfollow user :");
+        System.out.println("Enter 4 for viewing following users :");
+        System.out.println("Enter 5 for viewing followed users :");
+        int x =  input.nextInt();
+        input.nextLine();
+        switch (x) {
+                case 1:
+                    searchUser();
+                    break;
+                case 2:
+                    followUser(user);
+                    break;
+                case 3:
+                    unfollowUser(user);
+                    break;
+                case 4:
+                    viewFollowing(user);
+                    break;
+                case 5:
+                    viewFollowers(user);
+                    break;
+        }
+    }
     public static void searchUser(){
         System.out.println("Enter the username for searching :");
         String username = input.nextLine();
@@ -39,6 +66,7 @@ public class FollowController {
         }
         System.out.println("Enter the number to follow from the displayed user list :");
         int x = input.nextInt();
+        input.nextLine();
         User userb =  fetchedUsers.get(x-1);
         if(user.following.contains(userb)){
             System.out.println("You are already following");
@@ -60,6 +88,7 @@ public class FollowController {
         }
         System.out.println("Enter the number to unfollow from the displayed user list :");
         int x = input.nextInt();
+        input.nextLine();
         User userb =  user.following.get(x-1);
         user.following.remove(userb);
         userb.follower.remove(user);

@@ -71,4 +71,8 @@ public class UserController {
         }
         return null;
     }
+
+    public static void logoutUser(){
+        saveUsers();
+    }
 }

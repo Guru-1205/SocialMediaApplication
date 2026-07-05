@@ -18,6 +18,7 @@ public class ProfileController {
         System.out.println("Enter 4 for Follower/Following Count");
         System.out.println("Enter 5 for Posts Count");
         int x =  input.nextInt();
+        input.nextLine();
         switch (x){
             case 1:
                 viewProfile(user);
@@ -91,8 +92,8 @@ public class ProfileController {
         return user.following.size();
     }
 
-    public static int getPostCount(User user){
-        return user.posts.size();
+    public static void getPostCount(User user){
+        System.out.printf("Username - %s Post count - %d", user.getUsername(), user.posts.size());
     }
 
 }
